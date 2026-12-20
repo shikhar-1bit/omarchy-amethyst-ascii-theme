@@ -2,6 +2,8 @@
 
 Animated ASCII hands and an alternate OMARCHY wordmark on a slate background. The artwork is white, and an amethyst band moves through it. Both wallpapers have an intro and an 18-second repeating loop.
 
+![Amethyst ASCII desktop and terminal palette](preview.png)
+
 ## Install
 
 ```sh
